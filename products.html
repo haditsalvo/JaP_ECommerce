@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>eMercado - Todo lo que busques está aquí</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Raleway:300,300i,400,400i,700,700i,900,900i" rel="stylesheet">
+  <link href="css/font-awesome.min.css" rel="stylesheet">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <nav class="navbar"> 
+      <div class="logo-top">
+      <a class="navbar-brand" href="index.html">
+        <img class="logo-barra" src="img/logov1.png" alt="">
+      </a>
+      </div>
+      <div class="barra-busqueda">
+        <form class="d-flex ">
+         <input class="form-control" id="barraInput" type="search" placeholder="Buscar productos, marcas y más..." aria-label="Search">
+        </form>
+      </div>
+        <div id="contenedorBotones">
+          <div class="contenedorBotonRegistro">
+            <button class="botones" id="botonRegistro" href="#">Registrarse</button>
+          </div>
+          <div class="contenedorBotonIngreso">
+            <a class="botones" id="botonLogin" href="login.html">Ingresar
+              <img class="imagenUsuario" src="img/usuarioPerfil.png" alt="Imagen Usuario">
+            </a>
+            <a id="usuarioBtn" class="botones" href="my-profile.html" style="display:none;">
+              <span id="usuarioNombre"></span>
+            </a>
+          </div>
+          <div class="contenedorBotonCompra">
+            <a class="boton-compra" href="cart.html">Mis compras
+              <img class="carrito"src="img/carrito.png" alt="Imagen Carrito">
+            <a>
+          </div>
+        </div>
+  </nav>
+  <main class="pb-5 container">
+    <div id="contenedor-principal-products">
+      <!-- Aca comienzan los botones de filtros -->
+      <div id="botones-filtros">
+         
+
+        <div id="cont-filtro-precio-desc">
+          <button class="botones-filtros" id="filtro-precio-desc" href="#">
+              <img id="filtro-desc-img" src="img/filtroDesc.png" alt="Imagen Filtro Descendente Precio">$
+          </button>
+        </div>
+
+        <div id="cont-filtro-precio-asc">
+          <button class="botones-filtros" id="filtro-precio-asc" href="#">
+              <img id="filtro-asc-img" src="img/filtroAsc.png" alt="Imagen Filtro Ascendente Precio">$
+          </button>
+        </div>
+
+    
+        <div id="cont-filtro-rel">
+          <button class="botones-filtros" id="filtro-rel" href="#">
+              <img id="filtro-rel-img" src="img/filtroDesc.png" alt="Imagen Filtro Mayor Relevancia">Rel
+          </button>
+        </div>
+      </div>
+
+          <div>
+            <svg id="botonModo" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-brightness-high-fill naranja-products" viewBox="0 0 16 16">
+              <path d="M12 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/>
+            </svg>
+          </div>
+      <!-- Aca terminan los botones de filtros -->
+
+      <!-- Aca comienza filtrador por precio -->
+      <div id="cont-filtro-precio">
+        <form>
+          <label>Min</label>
+          <input class="filtro-precio-input" id="price-min" type="number" min="0">
+          <label>Max</label>
+          <input class="filtro-precio-input" id="price-max" type="number" min="0">
+          <button id="filtro-precio-btn">
+          Filtrar
+          </button>
+        </form>
+      </div>
+
+      <div id="cont-filtro-busq">
+        <form>
+          <label>Buscar:</label>
+          <input class="filtro-busqueda-input" id="busqueda">
+          <button id="filtro-busqueda-btn">
+          Buscar
+          </button>
+        </form>
+      </div>
+      <!-- Aca termina filtrador por precio -->
+
+      <!-- Aca se ingresan las tarjetas -->
+      <div id="contenedor-main-tarjetas">
+
+      </div>
+      <!-- Aca terminan las tarjetas -->
+
+    </div>
+  </main>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/init.js"></script>
+  <script src="js/products.js"></script>
+</body>
+
+</html>
